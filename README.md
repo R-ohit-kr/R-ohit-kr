@@ -1,112 +1,69 @@
-<div align="center">
-
-<img src="assets/hero-editorial.svg" alt="Rohit — Data insights, seen from a different angle" width="100%" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-R--ohit--kr-382337?style=flat-square&logo=github&logoColor=FFF4E8)](https://github.com/R-ohit-kr)
-[![Profile views](https://komarev.com/ghpvc/?username=R-ohit-kr&style=flat-square&color=E66E59&label=PROFILE+VIEWS)](https://github.com/R-ohit-kr)
-
-</div>
-
-## Data analyst · aspiring data scientist
-
-I’m **Rohit**, building my path in data analytics and data science. I’m interested in making complex information easier to understand—through thoughtful analysis, clear visualizations, and practical storytelling.
-
-> **My approach:** ask a better question → explore the evidence → communicate the insight.
-
----
-
-<img src="assets/about-lime.svg" alt="About Rohit: curious questions, careful analysis, clear communication" width="100%" />
-
-## About
-
-- **Focus:** data analysis, visualization, and the foundations of data science
-- **Working toward:** a strong, project-led portfolio and deeper applied machine-learning skills
-- **What I value:** careful problem framing, reproducible work, and communicating findings clearly
-- **Currently learning:** Python-based analysis, SQL, and machine-learning fundamentals
-
----
-
-<img src="assets/toolkit-tangerine.svg" alt="Illustrated data toolkit: Python, SQL, Excel, Power BI, pandas, NumPy, and machine learning" width="100%" />
-
-## Analytics toolkit
-
-*Tools and areas I’m building with; this is a learning-focused toolkit, not a claim of certification or mastery.*
+<p align="center">
+  <img src="./assets/hero-dashboard.svg" alt="Rohit Kumar · Data Analyst · Python, SQL, Power BI, Excel, Statistics" width="100%"/>
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-263C3A?style=for-the-badge&logo=python&logoColor=FFD166" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-263C3A?style=for-the-badge&logo=postgresql&logoColor=FF9A70" alt="SQL" />
-  <img src="https://img.shields.io/badge/Excel-263C3A?style=for-the-badge&logo=microsoftexcel&logoColor=9ED8B2" alt="Excel" />
-  <img src="https://img.shields.io/badge/Power%20BI-263C3A?style=for-the-badge&logo=powerbi&logoColor=F6D365" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Pandas-263C3A?style=for-the-badge&logo=pandas&logoColor=D5B7E8" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-263C3A?style=for-the-badge&logo=numpy&logoColor=9CCBFF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-263C3A?style=for-the-badge&logo=scikitlearn&logoColor=FF9A70" alt="Machine Learning" />
+  <a href="https://www.linkedin.com/in/rohit-kumar-65419a369/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:rohitkr10423@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-14b8a6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Based%20in-Jaipur%2C%20India-1e293b?style=for-the-badge&logo=googlemaps&logoColor=fbbf24" alt="Jaipur, India"/>
+  <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Internships-fbbf24?style=for-the-badge&logoColor=black" alt="Open to data analyst internships"/>
 </p>
 
 ---
 
-<img src="assets/work-cobalt.svg" alt="Selected work: a visual research board for questions, data, and discoveries" width="100%" />
+### `>_ whoami`
 
-## Selected work
+I'm **Rohit**, a final-year Computer Science student at Jaipur National University who likes finding the story hidden in messy data.
+I clean it with **Python**, question it with **SQL**, and turn it into dashboards people actually use with **Power BI**.
 
-I haven’t published analytics projects on this profile yet. I’m developing a portfolio that demonstrates the full workflow—from asking a useful question and preparing data to analysis, visualization, and communicating a clear outcome.
+> **My rule:** a chart isn't done until someone can make a decision from it.
 
-**Explore my repositories:** [github.com/R-ohit-kr](https://github.com/R-ohit-kr)
+<br/>
 
-*As projects are published, this section will highlight the question, methods, tools, and outcome for each one.*
+### `>_ SELECT * FROM toolkit`
 
----
+<img src="./assets/toolkit-query.svg" alt="Toolkit: Python (Pandas, NumPy), SQL, Power BI, Excel, Statistics, Git and GitHub" width="100%"/>
 
-<img src="assets/activity-burgundy.svg" alt="GitHub activity, interpreted as a colorful data visualization" width="100%" />
+<br/>
 
-## GitHub activity
+### `>_ how I work`
 
-<div align="center">
+<img src="./assets/pipeline.svg" alt="Workflow: Ask, Collect, Clean, Store and Query, Analyze, Tell the story" width="100%"/>
 
-<a href="https://github.com/R-ohit-kr">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=R-ohit-kr&show_icons=true&hide_border=true&bg_color=FFF4E8&title_color=7B3045&text_color=49343B&icon_color=319B78&rank_icon=github" alt="Rohit's GitHub statistics" />
-</a>
-<a href="https://github.com/R-ohit-kr">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=R-ohit-kr&hide_border=true&background=FFF4E8&ring=319B78&fire=E66E59&currStreakLabel=7B3045&sideLabels=49343B&currStreakNum=7B3045&sideNums=319B78" alt="Rohit's GitHub contribution streak" />
-</a>
+<br/>
 
-<br />
+### `>_ ls ./projects`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=R-ohit-kr&bg_color=FFF4E8&color=49343B&line=319B78&point=E66E59&area=true&hide_border=true" alt="Rohit's GitHub contribution activity graph" />
+| Project | Stack | What it answers | Status |
+|---|---|---|---|
+| **End-to-end analytics pipeline** | Python · SQL · Power BI | Raw CSV → cleaned data → SQL database → interactive dashboard | ![](https://img.shields.io/badge/-building-fbbf24?style=flat-square) |
+| **Business insights dashboard** | Power BI · DAX · Excel | KPI tracking and trend analysis for decision makers | ![](https://img.shields.io/badge/-up%20next-64748b?style=flat-square) |
+| **Invoice data extraction bot** | UiPath · Excel | Automates pulling structured data out of invoices | ![](https://img.shields.io/badge/-building-fbbf24?style=flat-square) |
 
-</div>
+<sub>Each repo ships with the question, the data, the cleaning steps, the SQL and the final insight, so you can follow the whole path.</sub>
 
-*Stats and activity are generated from GitHub and may take a little time to update.*
+<br/>
 
----
+### `>_ cat education.log`
 
-<img src="assets/credentials-coral.svg" alt="Milestones and credentials: room to celebrate future achievements" width="100%" />
+```yaml
+degree:      B.Tech, Computer Science (Robotics & Automation)
+university:  Jaipur National University, Jaipur
+graduating:  May 2027
+cgpa:        8.7
+certificate: AI-Powered Data Analyst, CodeWithHarry (Aug 2026)
+```
 
-## Certifications & achievements
+### `>_ now loading...`
 
-I haven’t listed certifications or formal achievements here because none have been shared for verification. This section will be updated as I earn and document relevant credentials and milestones.
-
----
-
-<img src="assets/learning-teal.svg" alt="Learning direction: a path from questions to insight and applied data science" width="100%" />
-
-## Learning & direction
-
-I’m strengthening my foundations in **data analysis, SQL, Python, data visualization, and applied machine learning**. My goal is to build useful, well-documented projects that connect sound analysis with clear communication.
-
----
-
-<img src="assets/connect-orange.svg" alt="Connect: a warm invitation to learn, collaborate, and share ideas" width="100%" />
-
-## Connect
-
-I’m open to learning, thoughtful collaboration, and entry-level opportunities in data analytics. The links below are placeholders until I add verified contact details:
-
-- **LinkedIn:** https://www.linkedin.com/in/rohit-kumar-65419a369/
-- **Portfolio:** [Add portfolio URL]
-- **Email:** rohitkr104232gmail.com
+- 🔨 Building my first end-to-end analytics project (Python → SQL → Power BI)
+- 📈 Going deeper into SQL window functions and DAX
+- 🎯 Looking for a **data analyst internship**, on-site in Jaipur or remote
 
 ---
 
-<div align="center">
-  <sub>Thoughtful analysis. Clear communication. Better decisions.</sub>
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=R-ohit-kr&label=profile%20views&color=14b8a6&style=flat-square" alt="profile views"/>
+  <br/>
+  <sub><code>SELECT insight FROM data WHERE question IS NOT NULL;</code></sub>
+</p>
