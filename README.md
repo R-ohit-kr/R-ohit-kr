@@ -32,18 +32,6 @@ I clean it with **Python**, question it with **SQL**, and turn it into dashboard
 
 <br/>
 
-### `>_ ls ./projects`
-
-| Project | Stack | What it answers | Status |
-|---|---|---|---|
-| **End-to-end analytics pipeline** | Python · SQL · Power BI | Raw CSV → cleaned data → SQL database → interactive dashboard | ![](https://img.shields.io/badge/-building-fbbf24?style=flat-square) |
-| **Business insights dashboard** | Power BI · DAX · Excel | KPI tracking and trend analysis for decision makers | ![](https://img.shields.io/badge/-up%20next-64748b?style=flat-square) |
-| **Invoice data extraction bot** | UiPath · Excel | Automates pulling structured data out of invoices | ![](https://img.shields.io/badge/-building-fbbf24?style=flat-square) |
-
-<sub>Each repo ships with the question, the data, the cleaning steps, the SQL and the final insight, so you can follow the whole path.</sub>
-
-<br/>
-
 ### `>_ cat education.log`
 
 ```yaml
