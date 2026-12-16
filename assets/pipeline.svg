@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+  <style>
+    .sans{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,monospace}
+    .flow{stroke-dasharray:6 10;animation:flow 1.2s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-32}}
+    .dot{animation:move 6s linear infinite}
+    @keyframes move{from{transform:translateX(0)}to{transform:translateX(1000px)}}
+    .n{animation:pop .5s ease-out backwards;transform-box:fill-box;transform-origin:center}
+    .n2{animation-delay:.15s}.n3{animation-delay:.3s}.n4{animation-delay:.45s}.n5{animation-delay:.6s}.n6{animation-delay:.75s}
+    @keyframes pop{from{opacity:0;transform:scale(.6)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="1200" height="230" rx="16" fill="#0b1020" stroke="#24375c"/>
+  <text x="36" y="40" class="mono" font-size="14" fill="#64748b"># how every project of mine runs</text>
+  <path d="M100 110H1100" stroke="#24375c" stroke-width="4"/>
+  <path class="flow" d="M100 110H1100" stroke="#2dd4bf" stroke-width="4" fill="none"/>
+  <circle class="dot" cx="100" cy="110" r="6" fill="#fbbf24"/>
+
+  <g class="sans" text-anchor="middle">
+    <g class="n"><circle cx="100" cy="110" r="30" fill="#111f38" stroke="#2dd4bf" stroke-width="2"/><text x="100" y="117" class="mono" font-size="18" font-weight="700" fill="#5eead4">01</text></g>
+    <text x="100" y="170" font-size="18" font-weight="700" fill="#f8fafc">Ask</text><text x="100" y="194" font-size="13" fill="#94a3b8">frame the business question</text>
+
+    <g class="n n2"><circle cx="300" cy="110" r="30" fill="#111f38" stroke="#2dd4bf" stroke-width="2"/><text x="300" y="117" class="mono" font-size="18" font-weight="700" fill="#5eead4">02</text></g>
+    <text x="300" y="170" font-size="18" font-weight="700" fill="#f8fafc">Collect</text><text x="300" y="194" font-size="13" fill="#94a3b8">CSV · Excel · APIs</text>
+
+    <g class="n n3"><circle cx="500" cy="110" r="30" fill="#111f38" stroke="#2dd4bf" stroke-width="2"/><text x="500" y="117" class="mono" font-size="18" font-weight="700" fill="#5eead4">03</text></g>
+    <text x="500" y="170" font-size="18" font-weight="700" fill="#f8fafc">Clean</text><text x="500" y="194" font-size="13" fill="#94a3b8">Python · Pandas</text>
+
+    <g class="n n4"><circle cx="700" cy="110" r="30" fill="#111f38" stroke="#2dd4bf" stroke-width="2"/><text x="700" y="117" class="mono" font-size="18" font-weight="700" fill="#5eead4">04</text></g>
+    <text x="700" y="170" font-size="18" font-weight="700" fill="#f8fafc">Store &amp; Query</text><text x="700" y="194" font-size="13" fill="#94a3b8">SQL database</text>
+
+    <g class="n n5"><circle cx="900" cy="110" r="30" fill="#111f38" stroke="#2dd4bf" stroke-width="2"/><text x="900" y="117" class="mono" font-size="18" font-weight="700" fill="#5eead4">05</text></g>
+    <text x="900" y="170" font-size="18" font-weight="700" fill="#f8fafc">Analyze</text><text x="900" y="194" font-size="13" fill="#94a3b8">EDA · statistics</text>
+
+    <g class="n n6"><circle cx="1100" cy="110" r="30" fill="#2a2412" stroke="#fbbf24" stroke-width="2"/><text x="1100" y="117" class="mono" font-size="18" font-weight="700" fill="#fde68a">06</text></g>
+    <text x="1100" y="170" font-size="18" font-weight="700" fill="#fbbf24">Tell the story</text><text x="1100" y="194" font-size="13" fill="#94a3b8">Power BI dashboard</text>
+  </g>
+</svg>
