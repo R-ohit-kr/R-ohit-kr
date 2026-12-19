@@ -7,29 +7,29 @@
     .cursor{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
     @media (prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
-  <rect width="1200" height="410" rx="16" fill="#0b1020" stroke="#24375c"/>
-  <path d="M0 16a16 16 0 0 1 16-16h1168a16 16 0 0 1 16 16v26H0z" fill="#111a2e"/>
-  <circle cx="24" cy="21" r="6" fill="#f87171"/><circle cx="44" cy="21" r="6" fill="#fbbf24"/><circle cx="64" cy="21" r="6" fill="#34d399"/>
-  <text x="600" y="26" text-anchor="middle" class="mono" font-size="13" fill="#64748b">rohit@analytics: ~/portfolio/toolkit.sql</text>
+  <rect width="1200" height="410" rx="16" fill="#111315" stroke="#25292D"/>
+  <path d="M0 16a16 16 0 0 1 16-16h1168a16 16 0 0 1 16 16v26H0z" fill="#25292D"/>
+  <circle cx="24" cy="21" r="6" fill="#E87942"/><circle cx="44" cy="21" r="6" fill="#C58B68"/><circle cx="64" cy="21" r="6" fill="#92999E"/>
+  <text x="600" y="26" text-anchor="middle" class="mono" font-size="13" fill="#92999E">rohit@analytics: ~/portfolio/toolkit.sql</text>
 
   <g class="mono" font-size="17">
-    <text x="36" y="84" xml:space="preserve"><tspan fill="#64748b">1 </tspan><tspan fill="#c084fc">SELECT</tspan><tspan fill="#e2e8f0"> tool, what_i_use_it_for </tspan><tspan fill="#c084fc">FROM</tspan><tspan fill="#e2e8f0"> rohit.toolkit </tspan><tspan fill="#c084fc">ORDER BY</tspan><tspan fill="#e2e8f0"> daily_use </tspan><tspan fill="#c084fc">DESC</tspan><tspan fill="#e2e8f0">;</tspan><tspan class="cursor" fill="#5eead4"> ▌</tspan></text>
+    <text x="36" y="84" xml:space="preserve"><tspan fill="#92999E">1 </tspan><tspan fill="#C58B68">SELECT</tspan><tspan fill="#F3EFE8"> tool, what_i_use_it_for </tspan><tspan fill="#C58B68">FROM</tspan><tspan fill="#F3EFE8"> rohit.toolkit </tspan><tspan fill="#C58B68">ORDER BY</tspan><tspan fill="#F3EFE8"> daily_use </tspan><tspan fill="#C58B68">DESC</tspan><tspan fill="#F3EFE8">;</tspan><tspan class="cursor" fill="#C58B68"> ▌</tspan></text>
   </g>
 
   <g class="mono" font-size="16">
-    <rect x="36" y="106" width="1128" height="38" rx="6" fill="#132036"/>
-    <text x="56" y="131" fill="#5eead4" font-weight="700">tool</text>
-    <text x="330" y="131" fill="#5eead4" font-weight="700">what_i_use_it_for</text>
+    <rect x="36" y="106" width="1128" height="38" rx="6" fill="#25292D"/>
+    <text x="56" y="131" fill="#C58B68" font-weight="700">tool</text>
+    <text x="330" y="131" fill="#C58B68" font-weight="700">what_i_use_it_for</text>
 
-    <g class="row r1"><text x="56" y="176" fill="#fbbf24">Python</text><text x="330" y="176" fill="#cbd5e1">Pandas &amp; NumPy for data cleaning, wrangling and exploratory analysis</text></g>
-    <path d="M36 190H1164" stroke="#16223a"/>
-    <g class="row r2"><text x="56" y="218" fill="#fbbf24">SQL</text><text x="330" y="218" fill="#cbd5e1">Joins, aggregations, CTEs and window functions to query relational data</text></g>
-    <path d="M36 232H1164" stroke="#16223a"/>
-    <g class="row r3"><text x="56" y="260" fill="#fbbf24">Power BI</text><text x="330" y="260" fill="#cbd5e1">Interactive dashboards, data modelling and DAX measures for KPIs</text></g>
-    <path d="M36 274H1164" stroke="#16223a"/>
-    <g class="row r4"><text x="56" y="302" fill="#fbbf24">Excel</text><text x="330" y="302" fill="#cbd5e1">Pivot tables, lookups and quick ad-hoc analysis</text></g>
-    <path d="M36 316H1164" stroke="#16223a"/>
-    <g class="row r5"><text x="56" y="344" fill="#fbbf24">Statistics</text><text x="330" y="344" fill="#cbd5e1">Descriptive stats, distributions and hypothesis testing</text></g>
-    <g class="row r7"><text x="36" y="386" fill="#64748b" font-size="14">(5 rows)  ·  version control: Git &amp; GitHub  ·  query OK</text></g>
+    <g class="row r1"><text x="56" y="176" fill="#E87942">Python</text><text x="330" y="176" fill="#F3EFE8">Pandas &amp; NumPy for data cleaning, wrangling and exploratory analysis</text></g>
+    <path d="M36 190H1164" stroke="#25292D"/>
+    <g class="row r2"><text x="56" y="218" fill="#E87942">SQL</text><text x="330" y="218" fill="#F3EFE8">Joins, aggregations, CTEs and window functions to query relational data</text></g>
+    <path d="M36 232H1164" stroke="#25292D"/>
+    <g class="row r3"><text x="56" y="260" fill="#E87942">Power BI</text><text x="330" y="260" fill="#F3EFE8">Interactive dashboards, data modelling and DAX measures for KPIs</text></g>
+    <path d="M36 274H1164" stroke="#25292D"/>
+    <g class="row r4"><text x="56" y="302" fill="#E87942">Excel</text><text x="330" y="302" fill="#F3EFE8">Pivot tables, lookups and quick ad-hoc analysis</text></g>
+    <path d="M36 316H1164" stroke="#25292D"/>
+    <g class="row r5"><text x="56" y="344" fill="#E87942">Statistics</text><text x="330" y="344" fill="#F3EFE8">Descriptive stats, distributions and hypothesis testing</text></g>
+    <g class="row r7"><text x="36" y="386" fill="#92999E" font-size="14">(5 rows)  ·  version control: Git &amp; GitHub  ·  query OK</text></g>
   </g>
 </svg>

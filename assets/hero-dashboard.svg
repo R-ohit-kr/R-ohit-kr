@@ -15,60 +15,60 @@
     @media (prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0f1b33"/></linearGradient>
-    <linearGradient id="barg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1c2a48" stroke-width="1"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111315"/><stop offset="1" stop-color="#111315"/></linearGradient>
+    <linearGradient id="barg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C58B68"/><stop offset="1" stop-color="#C58B68" stop-opacity=".45"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#25292D" stroke-width="1"/></pattern>
   </defs>
   <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
   <rect width="1200" height="340" rx="18" fill="url(#grid)" opacity=".55"/>
 
   <!-- left: identity -->
   <g class="fade">
-    <circle cx="66" cy="62" r="5" fill="#34d399" class="pulse"/>
-    <text x="80" y="67" class="mono" font-size="14" fill="#5eead4">status: open_to_internships = TRUE</text>
+    <circle cx="66" cy="62" r="5" fill="#E87942" class="pulse"/>
+    <text x="80" y="67" class="mono" font-size="14" fill="#C58B68">status: open_to_internships = TRUE</text>
   </g>
-  <text x="58" y="138" class="sans fade d1" font-size="60" font-weight="800" fill="#f8fafc" letter-spacing="-1">Rohit Kumar</text>
-  <text x="60" y="184" xml:space="preserve" class="sans fade d2" font-size="27" font-weight="600" fill="#fbbf24">Data Analyst<tspan fill="#94a3b8" font-weight="400">  ·  raw data → clear decisions</tspan></text>
+  <text x="58" y="138" class="sans fade d1" font-size="60" font-weight="800" fill="#F3EFE8" letter-spacing="-1">Rohit Kumar</text>
+  <text x="60" y="184" xml:space="preserve" class="sans fade d2" font-size="27" font-weight="600" fill="#E87942">Data Analyst<tspan fill="#92999E" font-weight="400">  ·  raw data → clear decisions</tspan></text>
   <g class="fade d3 mono" font-size="15">
-    <rect x="60" y="214" width="92" height="32" rx="16" fill="#132a3a" stroke="#2dd4bf" stroke-opacity=".5"/><text x="106" y="235" text-anchor="middle" fill="#99f6e4">Python</text>
-    <rect x="162" y="214" width="66" height="32" rx="16" fill="#132a3a" stroke="#2dd4bf" stroke-opacity=".5"/><text x="195" y="235" text-anchor="middle" fill="#99f6e4">SQL</text>
-    <rect x="238" y="214" width="104" height="32" rx="16" fill="#2a2412" stroke="#fbbf24" stroke-opacity=".5"/><text x="290" y="235" text-anchor="middle" fill="#fde68a">Power BI</text>
-    <rect x="352" y="214" width="78" height="32" rx="16" fill="#132a3a" stroke="#2dd4bf" stroke-opacity=".5"/><text x="391" y="235" text-anchor="middle" fill="#99f6e4">Excel</text>
-    <rect x="440" y="214" width="116" height="32" rx="16" fill="#132a3a" stroke="#2dd4bf" stroke-opacity=".5"/><text x="498" y="235" text-anchor="middle" fill="#99f6e4">Statistics</text>
+    <rect x="60" y="214" width="92" height="32" rx="16" fill="#25292D" stroke="#C58B68" stroke-opacity=".5"/><text x="106" y="235" text-anchor="middle" fill="#F3EFE8">Python</text>
+    <rect x="162" y="214" width="66" height="32" rx="16" fill="#25292D" stroke="#C58B68" stroke-opacity=".5"/><text x="195" y="235" text-anchor="middle" fill="#F3EFE8">SQL</text>
+    <rect x="238" y="214" width="104" height="32" rx="16" fill="#25292D" stroke="#E87942" stroke-opacity=".5"/><text x="290" y="235" text-anchor="middle" fill="#E87942">Power BI</text>
+    <rect x="352" y="214" width="78" height="32" rx="16" fill="#25292D" stroke="#C58B68" stroke-opacity=".5"/><text x="391" y="235" text-anchor="middle" fill="#F3EFE8">Excel</text>
+    <rect x="440" y="214" width="116" height="32" rx="16" fill="#25292D" stroke="#C58B68" stroke-opacity=".5"/><text x="498" y="235" text-anchor="middle" fill="#F3EFE8">Statistics</text>
   </g>
-  <text x="60" y="292" xml:space="preserve" class="mono fade d3" font-size="14" fill="#64748b">B.Tech CSE · Jaipur National University · Class of 2027 · Jaipur, India<tspan class="cursor" fill="#5eead4"> ▌</tspan></text>
+  <text x="60" y="292" xml:space="preserve" class="mono fade d3" font-size="14" fill="#92999E">B.Tech CSE · Jaipur National University · Class of 2027 · Jaipur, India<tspan class="cursor" fill="#C58B68"> ▌</tspan></text>
 
   <!-- right: mini dashboard -->
   <g transform="translate(700,34)">
-    <rect width="452" height="272" rx="14" fill="#0d1628" stroke="#24375c"/>
-    <circle cx="20" cy="20" r="5" fill="#f87171"/><circle cx="38" cy="20" r="5" fill="#fbbf24"/><circle cx="56" cy="20" r="5" fill="#34d399"/>
-    <text x="434" y="25" text-anchor="end" class="mono" font-size="12" fill="#64748b">insights_dashboard.pbix</text>
+    <rect width="452" height="272" rx="14" fill="#111315" stroke="#25292D"/>
+    <circle cx="20" cy="20" r="5" fill="#E87942"/><circle cx="38" cy="20" r="5" fill="#C58B68"/><circle cx="56" cy="20" r="5" fill="#92999E"/>
+    <text x="434" y="25" text-anchor="end" class="mono" font-size="12" fill="#92999E">insights_dashboard.pbix</text>
     <!-- KPI tiles -->
     <g class="sans">
-      <rect x="16" y="42" width="132" height="64" rx="10" fill="#111f38"/>
-      <text x="30" y="72" font-size="24" font-weight="700" fill="#f8fafc">8.7</text>
-      <text x="30" y="94" font-size="12" fill="#94a3b8">CGPA</text>
-      <rect x="160" y="42" width="132" height="64" rx="10" fill="#111f38"/>
-      <text x="174" y="72" font-size="24" font-weight="700" fill="#2dd4bf">5+</text>
-      <text x="174" y="94" font-size="12" fill="#94a3b8">core tools</text>
-      <rect x="304" y="42" width="132" height="64" rx="10" fill="#111f38"/>
-      <text x="318" y="72" font-size="24" font-weight="700" fill="#fbbf24">2027</text>
-      <text x="318" y="94" font-size="12" fill="#94a3b8">graduating</text>
+      <rect x="16" y="42" width="132" height="64" rx="10" fill="#25292D"/>
+      <text x="30" y="72" font-size="24" font-weight="700" fill="#F3EFE8">8.7</text>
+      <text x="30" y="94" font-size="12" fill="#92999E">CGPA</text>
+      <rect x="160" y="42" width="132" height="64" rx="10" fill="#25292D"/>
+      <text x="174" y="72" font-size="24" font-weight="700" fill="#C58B68">5+</text>
+      <text x="174" y="94" font-size="12" fill="#92999E">core tools</text>
+      <rect x="304" y="42" width="132" height="64" rx="10" fill="#25292D"/>
+      <text x="318" y="72" font-size="24" font-weight="700" fill="#E87942">2027</text>
+      <text x="318" y="94" font-size="12" fill="#92999E">graduating</text>
     </g>
     <!-- chart -->
     <g transform="translate(16,120)">
-      <rect width="420" height="138" rx="10" fill="#111f38"/>
-      <text x="14" y="22" class="sans" font-size="12" fill="#94a3b8">skills_growth  ·  2026</text>
-      <path d="M14 124H406" stroke="#24375c"/>
+      <rect width="420" height="138" rx="10" fill="#25292D"/>
+      <text x="14" y="22" class="sans" font-size="12" fill="#92999E">skills_growth  ·  2026</text>
+      <path d="M14 124H406" stroke="#92999E" stroke-opacity=".45"/>
       <rect class="bar" x="30"  y="92" width="34" height="32" rx="4" fill="url(#barg)"/>
       <rect class="bar b2" x="85"  y="82" width="34" height="42" rx="4" fill="url(#barg)"/>
       <rect class="bar b3" x="140" y="74" width="34" height="50" rx="4" fill="url(#barg)"/>
       <rect class="bar b4" x="195" y="62" width="34" height="62" rx="4" fill="url(#barg)"/>
       <rect class="bar b5" x="250" y="56" width="34" height="68" rx="4" fill="url(#barg)"/>
       <rect class="bar b6" x="305" y="44" width="34" height="80" rx="4" fill="url(#barg)"/>
-      <rect class="bar b7" x="360" y="34" width="34" height="90" rx="4" fill="#fbbf24"/>
-      <path class="line" d="M47 84 L102 74 L157 66 L212 52 L267 48 L322 36 L377 24" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="377" cy="24" r="4.5" fill="#fbbf24" class="pulse"/>
+      <rect class="bar b7" x="360" y="34" width="34" height="90" rx="4" fill="#E87942"/>
+      <path class="line" d="M47 84 L102 74 L157 66 L212 52 L267 48 L322 36 L377 24" fill="none" stroke="#E87942" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="377" cy="24" r="4.5" fill="#E87942" class="pulse"/>
     </g>
   </g>
 </svg>
