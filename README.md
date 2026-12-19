@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rohit-kumar-65419a369/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:rohitkr10423@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-14b8a6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Based%20in-Jaipur%2C%20India-1e293b?style=for-the-badge&logo=googlemaps&logoColor=fbbf24" alt="Jaipur, India"/>
-  <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Internships-fbbf24?style=for-the-badge&logoColor=black" alt="Open to data analyst internships"/>
+  <a href="https://www.linkedin.com/in/rohit-kumar-65419a369/"><img src="https://img.shields.io/badge/LinkedIn-Connect-F3EFE8?style=for-the-badge&logo=linkedin&logoColor=E87942&labelColor=25292D" alt="LinkedIn"/></a>
+  <a href="mailto:rohitkr10423@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-F3EFE8?style=for-the-badge&logo=gmail&logoColor=E87942&labelColor=25292D" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Based%20in-Jaipur%2C%20India-111315?style=for-the-badge&logo=googlemaps&logoColor=E87942&labelColor=25292D" alt="Jaipur, India"/>
+  <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Internships-E87942?style=for-the-badge&labelColor=25292D" alt="Open to data analyst internships"/>
 </p>
 
 ---
@@ -51,7 +51,7 @@ certificate: AI-Powered Data Analyst, CodeWithHarry (Aug 2026)
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=R-ohit-kr&label=profile%20views&color=14b8a6&style=flat-square" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=R-ohit-kr&label=profile%20views&color=E87942&style=flat-square" alt="profile views"/>
   <br/>
   <sub><code>SELECT insight FROM data WHERE question IS NOT NULL;</code></sub>
 </p>
