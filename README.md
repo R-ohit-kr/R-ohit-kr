@@ -46,7 +46,7 @@ I clean it with **Python**, question it with **SQL**, and turn it into dashboard
 degree:      B.Tech, Computer Science (Robotics & Automation)
 university:  Jaipur National University, Jaipur
 graduating:  May 2027
-cgpa:        8.7
+cgpa:        8.5
 certificate: AI-Powered Data Analyst, CodeWithHarry (Aug 2026)
 ```
 
